@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#f1f4e9"/>
+  <circle cx="1020" cy="85" r="220" fill="#e1ebd2"/>
+  <circle cx="1080" cy="600" r="270" fill="#e8eedc"/>
+  <rect x="83" y="76" width="48" height="48" rx="14" fill="#1c332b"/>
+  <path d="M96 91h10l7 23 7-23h10l-12 30h-10z" fill="#c9f36b"/>
+  <text x="148" y="111" fill="#1c332b" font-family="Arial, sans-serif" font-size="31" font-weight="700" letter-spacing="-1">versalo</text>
+  <text x="83" y="270" fill="#1c332b" font-family="Arial, sans-serif" font-size="76" font-weight="700" letter-spacing="-3">Sell in 30 languages</text>
+  <text x="83" y="365" fill="#1c332b" font-family="Arial, sans-serif" font-size="76" font-weight="700" letter-spacing="-3">by Friday</text>
+  <text x="87" y="426" fill="#64736a" font-family="Arial, sans-serif" font-size="25">Your Shopify store, ready for the world.</text>
+  <g transform="translate(867 181)">
+    <rect width="220" height="258" rx="22" fill="#fff" stroke="#e5ebdf" stroke-width="2"/>
+    <rect x="20" y="20" width="180" height="29" rx="8" fill="#f5f7f1"/>
+    <circle cx="37" cy="34" r="5" fill="#c9f36b"/>
+    <rect x="53" y="29" width="82" height="10" rx="5" fill="#d9e1d3"/>
+    <rect x="20" y="67" width="82" height="120" rx="12" fill="#e8ebdc"/>
+    <circle cx="77" cy="95" r="20" fill="#d1d99f"/>
+    <rect x="49" y="108" width="28" height="61" rx="8" fill="#f0edda" stroke="#304435" stroke-width="2"/>
+    <rect x="117" y="83" width="70" height="8" rx="4" fill="#a9b5a2"/>
+    <rect x="117" y="103" width="62" height="13" rx="6" fill="#1c332b"/>
+    <rect x="117" y="124" width="54" height="13" rx="6" fill="#1c332b"/>
+    <rect x="117" y="153" width="39" height="8" rx="4" fill="#a9b5a2"/>
+    <rect x="20" y="205" width="180" height="33" rx="9" fill="#c9f36b"/>
+    <text x="53" y="227" fill="#1c332b" font-family="Arial, sans-serif" font-size="12" font-weight="700">30 LANGUAGES LIVE</text>
+    <rect x="-45" y="45" width="94" height="32" rx="10" fill="#fff"/>
+    <text x="-29" y="66" fill="#405344" font-family="Arial, sans-serif" font-size="13">🇫🇷 Bonjour</text>
+    <rect x="173" y="176" width="100" height="32" rx="10" fill="#fff"/>
+    <text x="187" y="197" fill="#405344" font-family="Arial, sans-serif" font-size="13">🇯🇵 こんにちは</text>
+  </g>
+  <rect x="83" y="500" width="5" height="5" rx="2.5" fill="#9dc653"/>
+  <text x="99" y="506" fill="#768477" font-family="Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="2">ONE STORE. A WORLD OF CUSTOMERS.</text>
+</svg>
