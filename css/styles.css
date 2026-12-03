@@ -272,7 +272,9 @@ input:focus-visible {
   position: relative;
   z-index: 1;
   width: min(294px, 74%);
+  min-width: 0;
   padding: 13px 15px 11px;
+  overflow: hidden;
   border: 1px solid #edf0e9;
   border-radius: 12px;
   background: #fff;
